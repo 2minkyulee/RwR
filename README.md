@@ -1,0 +1,48 @@
+<h1 align="center">
+  RwR: Reconstructing High&#8209;Resolution<br>
+  Features without Reconstruction Loss
+</h1>
+
+<p align="center">
+  <a href="https://2minkyulee.github.io/">MinKyu Lee</a>,
+  <a href="https://plan-code.notion.site/Eunseo-Koh-971cf8aa8a42465c844567db9ef57269">Eunseo Koh</a>,
+  <a href="https://kangrnin.github.io/">Kangmin Seo</a>,
+  <a href="https://orcid.org/0000-0001-6843-5949">Hyun-Cheol Kim</a>,
+  <a href="https://orcid.org/0000-0002-0742-5429">Hyon-Gon Choo</a>,
+  <a href="https://sites.google.com/site/jaepilheo/">Jae-Pil Heo</a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/arXiv-coming_soon-9ca3af.svg?logo=arxiv&amp;logoColor=white" alt="arXiv coming soon">
+  <a href="https://2minkyulee.github.io/RwR-ProjectPage/"><img src="https://img.shields.io/badge/Project_Page-2563eb.svg" alt="Project Page"></a>
+  <a href="https://opensource.org/license/mit"><img src="https://img.shields.io/badge/License-MIT-238636.svg" alt="MIT License"></a>
+</p>
+
+**RwR** learns upsampling kernels directly from similarities between high- and low-resolution features. A single checkpoint works across vision foundation models.
+
+[Compare RwR, PixelUp, NAF, and AnyUp in the interactive viewer](https://2minkyulee.github.io/RwR-ProjectPage/demo/viewer.html)
+
+## TODO
+
+- [ ] We plan to release the training and inference code in **January 2027**, once our internal license review is complete.
+
+## Benchmark rankings
+
+**RwR** leads on all eight accuracy metrics and is the fastest of the four universal upsamplers at **19.24 FPS**.
+
+| Method | VOC | ADE20K | NYUv2 | RADSeg | COD10K | DIS5K | VOC @4 | NYUv2 @4 | FPS |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| AnyUp<br><sub>[GitHub](https://github.com/wimmerth/anyup) · [arXiv](https://arxiv.org/abs/2510.12764)</sub> | 3rd | 4th | 🥈 | 4th | 4th | 4th | 4th | 3rd | 4th |
+| NAF<br><sub>[GitHub](https://github.com/valeoai/NAF) · [arXiv](https://arxiv.org/abs/2511.18452)</sub> | 4th | 3rd | 3rd | 3rd | 3rd | 3rd | 3rd | 🥈 | 3rd |
+| PixelUp<br><sub>[GitHub](https://github.com/deepankkumar/PixelUp) · [arXiv](https://arxiv.org/abs/2608.02792)</sub> | 🥈 | 🥈 | 4th | 🥈 | 🥈 | 🥈 | 🥈 | 4th | 🥈 |
+| **RwR**<br><sub>[Full results](https://2minkyulee.github.io/RwR-ProjectPage/#results)</sub> | 🥇 | 🥇 | 🥇 | 🥇 | 🥇 | 🥇 | 🥇 | 🥇 | 🥇 |
+
+<sub>🥇 First · 🥈 Second · @4 measures accuracy within 4 px of object boundaries. FPS is for the upsampler alone on an RTX 3090.</sub>
+
+## Acknowledgments
+
+We thank the authors of AnyUp, NAF, and PixelUp for their excellent work on universal feature upsampling and for sharing their code. We adapted the RGB guidance branch and Spiral RoPE from PixelUp and the training loop from NAF.
+
+## License
+
+We plan to release the original RwR code under the [MIT License](https://opensource.org/license/mit). Third-party code and model weights remain subject to their respective licenses.
