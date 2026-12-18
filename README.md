@@ -1,6 +1,7 @@
 <h1 align="center">
-  RwR: Reconstructing High&#8209;Resolution<br>
-  Features without Reconstruction Loss
+  <img align="left" src="assets/rwr.gif" width="14%" alt="">
+  <img align="right" src="assets/spacer.svg" width="14%" alt="">
+  RwR: Reconstructing High&#8209;Resolution Features without Reconstruction Loss
 </h1>
 
 <p align="center">
@@ -20,11 +21,11 @@
 
 **RwR** learns upsampling kernels directly from similarities between high- and low-resolution features. A single checkpoint works across vision foundation models.
 
-[Compare RwR, PixelUp, NAF, and AnyUp in the interactive viewer](https://2minkyulee.github.io/RwR-ProjectPage/demo/viewer.html)
+![Upsampled features and aggregation kernels for RwR, PixelUp, NAF, and AnyUp](assets/teaser.jpg)
 
 ## TODO
 
-- [ ] We plan to release the training and inference code in **January 2027**, once our internal license review is complete.
+- [ ] We plan to release the training and inference code in **January 2027**, once the code release approval process is complete.
 
 ## Benchmark rankings
 
@@ -35,7 +36,7 @@
 | AnyUp<br><sub>[GitHub](https://github.com/wimmerth/anyup) · [arXiv](https://arxiv.org/abs/2510.12764)</sub> | 3rd | 4th | 🥈 | 4th | 4th | 4th | 4th | 3rd | 4th |
 | NAF<br><sub>[GitHub](https://github.com/valeoai/NAF) · [arXiv](https://arxiv.org/abs/2511.18452)</sub> | 4th | 3rd | 3rd | 3rd | 3rd | 3rd | 3rd | 🥈 | 3rd |
 | PixelUp<br><sub>[GitHub](https://github.com/deepankkumar/PixelUp) · [arXiv](https://arxiv.org/abs/2608.02792)</sub> | 🥈 | 🥈 | 4th | 🥈 | 🥈 | 🥈 | 🥈 | 4th | 🥈 |
-| **RwR**<br><sub>[Full results](https://2minkyulee.github.io/RwR-ProjectPage/#results)</sub> | 🥇 | 🥇 | 🥇 | 🥇 | 🥇 | 🥇 | 🥇 | 🥇 | 🥇 |
+| **RwR**<br><sub>[Project Page](https://2minkyulee.github.io/RwR-ProjectPage/)</sub> | 🥇 | 🥇 | 🥇 | 🥇 | 🥇 | 🥇 | 🥇 | 🥇 | 🥇 |
 
 <sub>🥇 First · 🥈 Second · @4 measures accuracy within 4 px of object boundaries. FPS is for the upsampler alone on an RTX 3090.</sub>
 
