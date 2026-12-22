@@ -5,12 +5,14 @@
 </h1>
 
 <p align="center">
-  <a href="https://2minkyulee.github.io/">MinKyu Lee</a>,
-  <a href="https://plan-code.notion.site/Eunseo-Koh-971cf8aa8a42465c844567db9ef57269">Eunseo Koh</a>,
-  <a href="https://kangrnin.github.io/">Kangmin Seo</a>,
-  <a href="https://orcid.org/0000-0001-6843-5949">Hyun-Cheol Kim</a>,
-  <a href="https://orcid.org/0000-0002-0742-5429">Hyon-Gon Choo</a>,
-  <a href="https://sites.google.com/site/jaepilheo/">Jae-Pil Heo</a>
+  <a href="https://2minkyulee.github.io/">MinKyu Lee</a><sup>1</sup>,
+  <a href="https://plan-code.notion.site/Eunseo-Koh-971cf8aa8a42465c844567db9ef57269">Eunseo Koh</a><sup>1</sup>,
+  <a href="https://kangrnin.github.io/">Kangmin Seo</a><sup>1</sup>,
+  <a href="https://orcid.org/0000-0001-6843-5949">Hyun-Cheol Kim</a><sup>2</sup>,
+  <a href="https://orcid.org/0000-0002-0742-5429">Hyon-Gon Choo</a><sup>2</sup>,
+  <a href="https://sites.google.com/site/jaepilheo/">Jae-Pil Heo</a><sup>1</sup><br>
+  <sup>1</sup> Sungkyunkwan University<br>
+  <sup>2</sup> Electronics and Telecommunications Research Institute
 </p>
 
 <p align="center">
