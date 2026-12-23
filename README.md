@@ -47,7 +47,7 @@
 If you use RwR in your research, please cite [our paper](https://arxiv.org/abs/2612.36271).
 
 ```bibtex
-@misc{lee2026rwrreconstructinghighresolutionfeatures,
+@misc{lee2026rwr,
   title         = {{RwR}: Reconstructing High-Resolution Features without Reconstruction Loss},
   author        = {MinKyu Lee and Eunseo Koh and Kangmin Seo and Hyun-Cheol Kim and Hyon-Gon Choo and Jae-Pil Heo},
   year          = {2026},
