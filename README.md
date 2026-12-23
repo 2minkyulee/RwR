@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/arXiv-coming_soon-9ca3af.svg?logo=arxiv&amp;logoColor=white" alt="arXiv coming soon">
+  <a href="https://arxiv.org/abs/2612.36271"><img src="https://img.shields.io/badge/arXiv-2612.36271-b31b1b.svg?logo=arxiv&amp;logoColor=white" alt="arXiv:2612.36271"></a>
   <a href="https://2minkyulee.github.io/RwR-ProjectPage/"><img src="https://img.shields.io/badge/Project_Page-2563eb.svg" alt="Project Page"></a>
   <a href="https://opensource.org/license/mit"><img src="https://img.shields.io/badge/License-MIT-238636.svg" alt="MIT License"></a>
 </p>
