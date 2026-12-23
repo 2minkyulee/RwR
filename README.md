@@ -42,6 +42,22 @@
 
 <sub>🥇 First · 🥈 Second · @4 measures accuracy within 4 px of object boundaries. FPS is for the upsampler alone on an RTX 3090.</sub>
 
+## Citation
+
+If you use RwR in your research, please cite [our paper](https://arxiv.org/abs/2612.36271).
+
+```bibtex
+@misc{lee2026rwrreconstructinghighresolutionfeatures,
+  title         = {{RwR}: Reconstructing High-Resolution Features without Reconstruction Loss},
+  author        = {MinKyu Lee and Eunseo Koh and Kangmin Seo and Hyun-Cheol Kim and Hyon-Gon Choo and Jae-Pil Heo},
+  year          = {2026},
+  eprint        = {2612.36271},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2612.36271}
+}
+```
+
 ## Acknowledgments
 
 We thank the authors of AnyUp, NAF, and PixelUp for their excellent work on universal feature upsampling and for sharing their code. We adapted the RGB guidance branch and Spiral RoPE from PixelUp and the training loop from NAF.
